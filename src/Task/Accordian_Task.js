@@ -1,4 +1,4 @@
-import {React,useState} from 'react'
+import {useState} from 'react'
 
 function Accordian_Task() {
   const [open,setOpen] = useState(false);
