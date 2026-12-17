@@ -1,4 +1,4 @@
-import {useState,React} from 'react'
+import {useState} from 'react'
 import axios from 'axios'
 import {Button, } from '@mui/material'
 import { useEffect } from 'react';
@@ -12,7 +12,7 @@ const MongoData = () => {
       .catch((err)=>{
         console.log(err.message)
       })
-      sessionStorage
+      
 
     },[])
     console.log(userData[0])

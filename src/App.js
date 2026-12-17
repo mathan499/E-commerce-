@@ -1,4 +1,4 @@
-import React from 'react'
+
 import Register from './Register'
 import MongoData from './MongoData'
 import ProductOrder from './Admin'
