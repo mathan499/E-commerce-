@@ -61,15 +61,15 @@
 import React from 'react'
 import { useState , useEffect } from 'react'
 import axios from 'axios'
-import { useNavigate } from 'react-router-dom';
-import { Button } from '@mui/material';
+
+
 import { Link } from "react-router-dom";
 
 
 
 const Datasharing = () => {
 
-    const navigate = useNavigate();
+
 
       const [userData, setUserData] = useState([]);
     

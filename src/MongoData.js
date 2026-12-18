@@ -18,7 +18,7 @@ const MongoData = () => {
     console.log(userData[0])
 
     const checkLogin = () => {
-      if (userData[0].pass == 1234)  {
+      if (userData[0].pass === 1234)  {
         console.log("sucess")
       } 
       else{
@@ -36,16 +36,16 @@ const MongoData = () => {
     //  setUser2({...user2,[e.target.name]:e.target.value})
     // }
 
-    const addItem = async () => {
+    // const addItem = async () => {
       // const combinedData = [user1,user2];
       // console.log("sending:",combinedData);
 
 
 
-      const res=await axios.post("http://localhost:5000/add",user)
+      // const res=await axios.post("http://localhost:5000/add",user)
       
 
-    }
+    
     
 
 
@@ -69,7 +69,6 @@ const MongoData = () => {
         <Button onClick={addOne}>POST</Button> */}
         
     </>
-  )
-}
+  )}
 
 export default MongoData
