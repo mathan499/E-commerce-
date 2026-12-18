@@ -4,6 +4,8 @@ import MongoData from './MongoData'
 import ProductOrder from './Admin'
 import OrderTracking from './OrderTracking'
 import Datasharing from './Datasharing'
+import Expense from './Expense'
+import { Route,Routes } from 'react-router'
 
 
 
@@ -12,10 +14,15 @@ function App() {
     <div>
       {/* <Register/> */}
       {/* <Web/> */}
-     {/* <Datasharing/> */}
+     {/* <Datasharing/>
+     <Expense/> */}
+     <Routes>
+      <Route path="/" element={<Expense/>} />
+      <Route path="/myexpense" element={< Datasharing/>} />
+    </Routes>
       {/* <MongoData/> */}
-       <ProductOrder/>
-       <OrderTracking/>
+       {/* <ProductOrder/>
+       <OrderTracking/> */}
       {/* <OrderTracking/> */}
     
       
